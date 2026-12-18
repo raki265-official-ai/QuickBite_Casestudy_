@@ -1,0 +1,5 @@
+Stage,Count,Session conversion %,Previous stage conversion %
+Sessions,200,100.0,
+Cart,120,60.0,60.0
+Checkout,80,40.0,66.66666666666666
+Orders,48,24.0,60.0
