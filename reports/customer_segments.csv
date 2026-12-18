@@ -1,0 +1,4 @@
+segment,customers,orders,gross_sales,sales_share_pct
+One-time,23,23,13650.0,52.09923664122137
+Occasional,12,25,12550.0,47.900763358778626
+Loyal,0,0,0.0,0.0
