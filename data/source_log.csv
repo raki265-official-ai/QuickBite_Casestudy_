@@ -1,5 +1,0 @@
-Source,Type,Date,Location,Information,Limitation
-Eternal Q1 FY26,Primary company release,2025-07-21,https://www.eternal.com/blog/q1fy26/,Food delivery margin 5.0% of NOV,"Quarterly aggregate, not session data"
-Eternal Q2 FY26,Primary company release,2025-10-16,https://www.eternal.com/blog/q2fy26-dbaadd03/,Food delivery margin 5.3% of NOV,No weekend profit split
-Eternal Q3 FY26,Primary company release,2026-01-21,https://www.eternal.com/blog/q3fy26/,Food delivery margin 5.4%,No customer-level records
-QuickBite classroom CSV,Synthetic practice data,2024 order dates (simulated),data/quickbite_sessions.csv,Session flags and order metrics,Small simulated sample; license not specified
