@@ -1,0 +1,14 @@
+Field,Raw type,Classification,Meaning,Unit,Limitation
+session_id,object,ID,Unique session identifier,Text,Check uniqueness
+city,object,Dimension,Recorded city,City name,Limited geography
+hour,int64,Dimension,Recorded session hour,0–23,Timezone unknown
+session,int64,Measure,Session flag,0/1,All rows represent sessions
+cart,int64,Measure,Cart stage reached,0/1,No item counts
+checkout,int64,Measure,Checkout stage reached,0/1,No payment status
+order,int64,Measure,Completed order flag,0/1,No separate order identifier
+delivery_time_min,float64,Measure,Delivery duration,Minutes,Prep/rider split unavailable
+rating,float64,Measure,Customer rating,1–5,Only completed orders
+order_value,float64,Measure,Gross order amount,INR,Tax definition unknown
+discount,float64,Measure,Discount amount,INR,Coupon details unavailable
+order_date,object,Date,Recorded order date,YYYY-MM-DD,Not available for incomplete sessions
+customer_id,object,ID,Simulated customer identifier,Text,Only completed orders
