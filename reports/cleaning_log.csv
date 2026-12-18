@@ -1,7 +1,0 @@
-Issue,Action,Rows before,Rows after
-Duplicates,Remove exact copies,205,200
-City spelling,Standardize Bengaluru,200,200
-Currency text,Convert to numeric,200,200
-Negative duration,Restore from original,200,200
-Date type,Convert to datetime,200,200
-Missing order details,Keep non-order blanks,200,200
